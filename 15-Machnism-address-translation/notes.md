@@ -20,6 +20,7 @@ The generic technique used is **hardware-based address translation** (or just ad
 ---
 
 ## 📝 3. Assumptions
+//
 To simplify the initial explanation, the chapter makes a few unrealistic assumptions (which will be relaxed later):
 1.  **Contiguity:** The user's address space is placed *contiguously* in physical memory.
 2.  **Size:** The address space is *not too big* (specifically, it is less than the size of physical memory).
