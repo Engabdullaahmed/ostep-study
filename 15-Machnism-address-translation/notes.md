@@ -46,7 +46,7 @@ To solve the relocation problem, the system uses a technique known as **base and
     2.  **Bounds (or Limit) Register:** Holds the size of the address space to ensure protection.
 *   **Translation Equation:** 
     `physical address = virtual address + base`
-*   **Physical Memory (Figure 15.2):** Shows the process placed in physical memory starting at 32 KB, occupying 16 KB (from 32 KB to 48 KB). The OS chooses this slot and sets the Base register to 32 KB.
+*   **Physical Memory** Shows the process placed in physical memory starting at 32 KB, occupying 16 KB (from 32 KB to 48 KB). The OS chooses this slot and sets the Base register to 32 KB.
 
 ---
 
@@ -111,9 +111,16 @@ While base and bounds virtualization is simple and fast, it has a significant fl
 *   Because the entire address space is placed contiguously in a fixed-sized slot, the space between the Stack and the Heap is **wasted** (allocated but unused).
 *   Even if physical memory has plenty of free space, this wasted "slack" space inside each allocated chunk prevents the OS from running more processes efficiently.
 
+Base/Bounds: Allocates one large contiguous block ➔ contains wasted unused space inside it (Internal Fragmentation).
+
+Segmentation: Divides that large block into separate smaller segments (e.g., Code, Heap, Stack) ➔ solves this wasted space problem.
+
+
 ---
 
 ## 🚀 10. Summary & Next Steps
 *   **Address Translation** allows the OS to control every memory access, ensuring bounds are respected and processes are isolated.
 *   **Base-and-bounds** is efficient (little hardware logic) and provides protection, but suffers from **Internal Fragmentation**.
 *   **Next Chapter:** To avoid wasting physical memory, we need more sophisticated machinery. The next step is a slight generalization of base and bounds known as **Segmentation**.
+
+
