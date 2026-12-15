@@ -51,7 +51,7 @@ With Base = 13835 and Limit = 1024, all 10 generated virtual addresses (maximum 
 
 
 
-![alt text](images/image--.png)
+![alt text](images/image---.png)
 ![alt text](images/image-2-.png)
 Running with larger parameters (-a 4096, -p 65536) preserves the same translation and bounds-checking rules: Physical = Virtual + Base and VA < Bounds.
 To keep all generated addresses valid, the bounds register must be at least the address space size (4096), and to fit the whole space in physical memory, Max Bounds = 65536 - Base.
